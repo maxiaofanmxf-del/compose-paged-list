@@ -1,4 +1,4 @@
-package io.github.maxiaofanmxf.paged.sample
+package io.github.suzy.paged.sample
 
 import androidx.compose.ui.test.assertIsDisplayed
 import androidx.compose.ui.test.junit4.createAndroidComposeRule

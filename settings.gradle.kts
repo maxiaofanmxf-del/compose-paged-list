@@ -22,6 +22,6 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "compose-paged"
+rootProject.name = "compose-paged-list"
 include(":paged")
 include(":app")

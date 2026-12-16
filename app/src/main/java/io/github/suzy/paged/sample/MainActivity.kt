@@ -1,4 +1,4 @@
-package io.github.maxiaofanmxf.paged.sample
+package io.github.suzy.paged.sample
 
 import android.os.Bundle
 import androidx.activity.ComponentActivity

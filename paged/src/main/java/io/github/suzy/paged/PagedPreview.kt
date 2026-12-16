@@ -1,4 +1,4 @@
-package io.github.maxiaofanmxf.paged
+package io.github.suzy.paged
 
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.PaddingValues

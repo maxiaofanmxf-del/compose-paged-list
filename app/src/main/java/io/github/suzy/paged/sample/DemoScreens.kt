@@ -1,4 +1,4 @@
-package io.github.maxiaofanmxf.paged.sample
+package io.github.suzy.paged.sample
 
 import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.Arrangement
@@ -26,9 +26,9 @@ import androidx.compose.runtime.setValue
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.unit.dp
-import io.github.maxiaofanmxf.paged.PagedColumn
-import io.github.maxiaofanmxf.paged.PagedGrid
-import io.github.maxiaofanmxf.paged.PagedState
+import io.github.suzy.paged.PagedColumn
+import io.github.suzy.paged.PagedGrid
+import io.github.suzy.paged.PagedState
 import kotlinx.collections.immutable.toImmutableList
 import kotlinx.coroutines.delay
 import kotlinx.coroutines.launch

@@ -1,4 +1,4 @@
-package io.github.maxiaofanmxf.paged
+package io.github.suzy.paged
 
 import kotlinx.collections.immutable.ImmutableList
 import kotlinx.collections.immutable.persistentListOf

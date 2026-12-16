@@ -1,4 +1,4 @@
-# compose-paged
+# compose-paged-list
 
 Jetpack Compose paged list helpers: `PagedColumn`, `PagedGrid`, shared `PagedState`, and load-more scaffolding.
 
@@ -6,7 +6,7 @@ Jetpack Compose paged list helpers: `PagedColumn`, `PagedGrid`, shared `PagedSta
 
 | Module | Purpose |
 |--------|---------|
-| `:paged` | Library (`io.github.maxiaofanmxf.paged`) |
+| `:paged` | Library (`io.github.suzy.paged`) |
 | `:app` | Sample app (column + grid demos) |
 
 ## Run sample
@@ -20,7 +20,7 @@ Jetpack Compose paged list helpers: `PagedColumn`, `PagedGrid`, shared `PagedSta
 ```kotlin
 // settings.gradle.kts
 include(":paged")
-project(":paged").projectDir = file("../compose-paged/paged")
+project(":paged").projectDir = file("../compose-paged-list/paged")
 
 // app/build.gradle.kts
 implementation(project(":paged"))

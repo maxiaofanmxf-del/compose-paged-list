@@ -4,7 +4,7 @@ plugins {
 }
 
 android {
-    namespace = "io.github.maxiaofanmxf.paged"
+    namespace = "io.github.suzy.paged"
     compileSdk {
         version = release(37)
     }

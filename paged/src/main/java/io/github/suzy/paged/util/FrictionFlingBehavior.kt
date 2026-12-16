@@ -1,4 +1,4 @@
-package io.github.maxiaofanmxf.paged.util
+package io.github.suzy.paged.util
 
 import androidx.compose.animation.core.AnimationState
 import androidx.compose.animation.core.DecayAnimationSpec

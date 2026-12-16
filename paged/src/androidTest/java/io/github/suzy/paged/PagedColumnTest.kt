@@ -1,4 +1,4 @@
-package io.github.maxiaofanmxf.paged
+package io.github.suzy.paged
 
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.material3.Text

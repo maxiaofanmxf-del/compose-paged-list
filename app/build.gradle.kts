@@ -4,13 +4,13 @@ plugins {
 }
 
 android {
-    namespace = "io.github.maxiaofanmxf.paged.sample"
+    namespace = "io.github.suzy.paged.sample"
     compileSdk {
         version = release(37)
     }
 
     defaultConfig {
-        applicationId = "io.github.maxiaofanmxf.paged.sample"
+        applicationId = "io.github.suzy.paged.sample"
         minSdk = 24
         targetSdk = 35
         versionCode = 1
